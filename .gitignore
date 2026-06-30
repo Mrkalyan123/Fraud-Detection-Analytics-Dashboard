@@ -1,0 +1,26 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Dataset (manually placed)
+dataset/creditcard.csv
+
+# Large Predictions CSV
+output/predictions.csv
+
+# Trained Model Binaries
+models/*.pkl
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# OS Specific Files
+.DS_Store
+Thumbs.db
